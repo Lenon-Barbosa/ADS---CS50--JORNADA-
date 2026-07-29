@@ -9,8 +9,7 @@ ADS
 * Tecnologias Digitais Emergentes
 * Arquitetura e Organização de Computadores
 * Lógica de Programação e Algoritmos.
-* 
- CS50
+  CS50
  *Introdução e Pensamento Computacional
 *Linguagem C
 *Estruturas de Dados
