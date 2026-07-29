@@ -5,7 +5,6 @@ SOBRE MIM
 
 Atualmente sou analista automotivo em uma mult nacional
 Gosto de boas leituras, fut de vez em quando e muita leitura 
-
 ADS
 * Logica de programação e algoritmos
 * Linguagens linear e geometria analitica
