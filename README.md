@@ -1,10 +1,5 @@
 Ola, prazer em conhece-los me chamo Lenon 
 Estudante de Análise e Desenvolvimento de Sistemas e aluno do CS50 Havard.
-
-SOBRE MIM 
-
-Atualmente sou analista automotivo em uma mult nacional
-Gosto de boas leituras, fut de vez em quando e muita leitura 
 ADS
 * Logica de programação e algoritmos
 * Linguagens linear e geometria analitica
