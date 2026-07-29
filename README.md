@@ -1,5 +1,6 @@
 Ola, prazer em conhece-los me chamo Lenon 
 Estudante de Análise e Desenvolvimento de Sistemas e aluno do CS50 Havard.
+
 ADS
 * Logica de programação e algoritmos
 * Linguagens linear e geometria analitica
@@ -9,7 +10,6 @@ ADS
 * Tecnologias Digitais Emergentes
 * Arquitetura e Organização de Computadores
 * Lógica de Programação e Algoritmos.
-
  CS50
  *Introdução e Pensamento Computacional
 *Linguagem C
