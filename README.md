@@ -14,7 +14,7 @@ ADS
 * *Projetos de Softwares
 * Tecnologias Digitais Emergentes
 * Arquitetura e Organização de Computadores
-* Lógica de Programação e Algoritmos
+* Lógica de Programação e Algoritmos.
 
  CS50
 *Introdução e Pensamento Computacional
