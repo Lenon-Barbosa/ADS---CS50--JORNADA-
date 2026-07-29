@@ -16,7 +16,7 @@ ADS
 * Lógica de Programação e Algoritmos.
 
  CS50
-*Introdução e Pensamento Computacional
+ *Introdução e Pensamento Computacional
 *Linguagem C
 *Estruturas de Dados
 *Linguagem Python
